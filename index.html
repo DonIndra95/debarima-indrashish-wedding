@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Debarima &amp; Indrashish — Wedding Invitation</title>
+  <meta name="description" content="Together with the Paul Family, we cordially invite you to the wedding celebrations of Debarima Paul and Indrashish Roy (28–31 January 2027)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient floating golden petals / sparkles canvas -->
+  <canvas id="petalsCanvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Navigation Bar -->
+  <header class="top-nav" id="topNav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand">D <span class="amp">&amp;</span> I</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#invitation">Invite Video</a>
+        <a href="#events">Ceremonies</a>
+        <a href="#locations">Location QRs</a>
+      </nav>
+      <a href="#locations" class="nav-cta">Directions</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="container">
+        <div class="scroll-card hero-card">
+          <!-- Ornate Corner Flourishes -->
+          <span class="corner tl" aria-hidden="true"></span>
+          <span class="corner tr" aria-hidden="true"></span>
+          <span class="corner bl" aria-hidden="true"></span>
+          <span class="corner br" aria-hidden="true"></span>
+
+          <div class="ganesha-medallion">
+            <img src="assets/ganesha.jpg" alt="Lord Ganesha auspicious wedding illustration" loading="eager" />
+          </div>
+
+          <p class="eyebrow">With the Blessings of Lord Ganesha</p>
+
+          <p class="hosts">
+            <strong>Sri Debasish Paul &amp; Smt. Anuradha Paul</strong><br />
+            cordially invite you and your family to grace the auspicious wedding of
+          </p>
+
+          <div class="couple-lockup">
+            <div class="person-block">
+              <h1 class="couple-name">Debarima</h1>
+              <p class="parentage">daughter of Sri Debasish Paul &amp; Smt. Anuradha Paul</p>
+            </div>
+            <span class="title-amp" aria-hidden="true">&amp;</span>
+            <div class="person-block">
+              <p class="couple-name">Indrashish</p>
+              <p class="parentage">younger son of Sri Bishwajit Roy &amp; Smt. Ipsita Roy</p>
+            </div>
+          </div>
+
+          <div class="gold-divider" aria-hidden="true">
+            <span class="line"></span>
+            <span class="diamond">❖</span>
+            <span class="line"></span>
+          </div>
+
+          <p class="hero-date">28th – 31st January, 2027 · Kolkata</p>
+
+          <!-- Live Countdown -->
+          <div class="countdown-wrap" aria-label="Countdown to Wedding Ceremony">
+            <p class="countdown-label">Counting down to Shubho Bibaho · Friday, 29 January 2027 · 6:00 PM</p>
+            <div class="countdown-grid" id="countdownGrid">
+              <div class="count-box">
+                <span class="count-num" id="cdDays">--</span>
+                <span class="count-unit">Days</span>
+              </div>
+              <div class="count-box">
+                <span class="count-num" id="cdHours">--</span>
+                <span class="count-unit">Hours</span>
+              </div>
+              <div class="count-box">
+                <span class="count-num" id="cdMins">--</span>
+                <span class="count-unit">Minutes</span>
+              </div>
+              <div class="count-box">
+                <span class="count-num" id="cdSecs">--</span>
+                <span class="count-unit">Seconds</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#invitation" class="btn btn-primary">Watch Invitation Video</a>
+            <a href="#locations" class="btn btn-outline">Scan Location QRs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMBEDDED WEDDING INVITATION VIDEO -->
+    <section id="invitation" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Animated Invitation</p>
+          <h2>The Wedding Film</h2>
+          <p class="section-sub">Press play to experience the complete illustrated story of all our wedding ceremonies.</p>
+        </div>
+
+        <div class="video-stage">
+          <div class="video-frame">
+            <video
+              id="inviteVideo"
+              controls
+              playsinline
+              preload="metadata"
+              poster="assets/couple_closing.jpg"
+            >
+              <source src="assets/wedding_invite.mp4" type="video/mp4" />
+              Your browser does not support HTML5 video.
+            </video>
+          </div>
+          <div class="video-caption-bar">
+            <button type="button" class="btn btn-primary" id="playVideoBtn">Play Video with Sound</button>
+            <a href="assets/wedding_invite.mp4" download="Debarima_Indrashish_Wedding_Invite.mp4" class="btn btn-outline">Download Video</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CEREMONIES TIMELINE -->
+    <section id="events" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Save the Dates</p>
+          <h2>Wedding Ceremonies</h2>
+          <p class="section-sub">Three joyful days of timeless Bengali traditions, blessings, and celebration.</p>
+        </div>
+
+        <div class="events-timeline">
+          <!-- Event 1: Aiburobhath -->
+          <article class="event-card scroll-card">
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+            <div class="event-day-pill">Day 1 · Thursday, 28 January 2027</div>
+            <h3>Aiburobhath</h3>
+            <p class="event-quote">“The bride’s last meal as a maiden, fed with love by the family”</p>
+            <p class="event-venue"><strong>Venue:</strong> House no 44, Panchanantala, Mohanpur, Barrackpore</p>
+            <div class="event-actions">
+              <button type="button" class="btn-link cal-btn" data-event="aiburobhath">+ Add to Calendar</button>
+              <a href="#qr-residence" class="btn-link">View Location QR &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Event 2: Briddhi -->
+          <article class="event-card scroll-card">
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+            <div class="event-day-pill">Day 2 Morning · Friday, 29 January 2027</div>
+            <h3>Briddhi</h3>
+            <p class="event-quote">“Blessings of the ancestors come before every new beginning”</p>
+            <p class="event-venue"><strong>Venue:</strong> House no 44, Panchanantala, Mohanpur, Barrackpore</p>
+            <div class="event-actions">
+              <button type="button" class="btn-link cal-btn" data-event="briddhi">+ Add to Calendar</button>
+              <a href="#qr-residence" class="btn-link">View Location QR &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Event 3: Gaye Holud -->
+          <article class="event-card scroll-card">
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+            <div class="event-day-pill">Day 2 Midday · Friday, 29 January 2027</div>
+            <h3>Gaye Holud (Haldi)</h3>
+            <p class="event-quote">“Turmeric, fish and sweets, sent as the bride’s gifts”</p>
+            <p class="event-venue"><strong>Venue:</strong> House no 44, Panchanantala, Mohanpur, Barrackpore</p>
+            <div class="event-actions">
+              <button type="button" class="btn-link cal-btn" data-event="haldi">+ Add to Calendar</button>
+              <a href="#qr-residence" class="btn-link">View Location QR &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Event 4: Shubho Bibaho -->
+          <article class="event-card scroll-card featured-event">
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+            <div class="event-day-pill">Day 2 Evening · Friday, 29 January 2027 · From 6:00 PM</div>
+            <h3>Shubho Bibaho (Wedding)</h3>
+            <p class="event-quote">“Where history and joy meet”</p>
+            <p class="event-venue"><strong>Venue:</strong> Maya Villa, Kundu Bari More, Kalyani Highway, Barrackpore, Kolkata – 700122</p>
+            <div class="event-actions">
+              <button type="button" class="btn-link cal-btn" data-event="wedding">+ Add to Calendar</button>
+              <a href="#qr-wedding" class="btn-link">View Location QR &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Event 5: Boubhat Reception -->
+          <article class="event-card scroll-card featured-event">
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+            <div class="event-day-pill">Day 3 · Sunday, 31 January 2027</div>
+            <h3>Boubhat Reception</h3>
+            <p class="event-quote">“The bride is welcomed into her new home”</p>
+            <p class="event-venue"><strong>Venue:</strong> “Club House”, Bijjoypur Town Club, H.B Town, Sodepur, Kolkata – 700110</p>
+            <div class="event-actions">
+              <button type="button" class="btn-link cal-btn" data-event="reception">+ Add to Calendar</button>
+              <a href="#qr-reception" class="btn-link">View Location QR &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOCATION QR CODES SECTION -->
+    <section id="locations" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Scan to Navigate</p>
+          <h2>Venue Location QRs</h2>
+          <p class="section-sub">Scan any QR code with your phone camera for Google Maps directions, or tap below to open or download the printable QR card.</p>
+        </div>
+
+        <div class="qr-grid">
+          <!-- QR 1: Pre-Wedding Residence -->
+          <div class="qr-card scroll-card" id="qr-residence">
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+
+            <span class="qr-badge">28 &amp; 29 January 2027</span>
+            <h3>Pre-Wedding Ceremonies</h3>
+            <p class="qr-events-list">Aiburobhath · Briddhi · Gaye Holud</p>
+
+            <div class="qr-img-box">
+              <img src="assets/qr_residence.png" alt="Google Maps QR code for House no 44, Panchanantala, Mohanpur, Barrackpore" />
+            </div>
+
+            <p class="qr-address">House no 44, Panchanantala, Mohanpur, Barrackpore</p>
+
+            <div class="qr-actions">
+              <a class="btn btn-primary btn-sm" id="mapBtnResidence" target="_blank" rel="noopener noreferrer">Open Google Maps</a>
+              <button type="button" class="btn btn-outline btn-sm copy-btn" data-address="House no 44, Panchanantala, Mohanpur, Barrackpore">Copy Address</button>
+              <a class="btn btn-ghost btn-sm" href="assets/qr_card_residence.png" download="QR_PreWedding_Barrackpore.png">Download QR Card</a>
+            </div>
+          </div>
+
+          <!-- QR 2: Wedding Venue -->
+          <div class="qr-card scroll-card" id="qr-wedding">
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+
+            <span class="qr-badge">29 January 2027 · From 6:00 PM</span>
+            <h3>Shubho Bibaho (Wedding)</h3>
+            <p class="qr-events-list">Maya Villa</p>
+
+            <div class="qr-img-box">
+              <img src="assets/qr_wedding.png" alt="Google Maps QR code for Maya Villa, Kundu Bari More, Kalyani Highway, Barrackpore" />
+            </div>
+
+            <p class="qr-address">Maya Villa, Kundu Bari More, Kalyani Highway, Barrackpore, Kolkata – 700122</p>
+
+            <div class="qr-actions">
+              <a class="btn btn-primary btn-sm" id="mapBtnWedding" target="_blank" rel="noopener noreferrer">Open Google Maps</a>
+              <button type="button" class="btn btn-outline btn-sm copy-btn" data-address="Maya Villa, Kundu Bari More, Kalyani Highway, Barrackpore, Kolkata - 700122">Copy Address</button>
+              <a class="btn btn-ghost btn-sm" href="assets/qr_card_wedding.png" download="QR_Wedding_MayaVilla.png">Download QR Card</a>
+            </div>
+          </div>
+
+          <!-- QR 3: Reception Venue -->
+          <div class="qr-card scroll-card" id="qr-reception">
+            <span class="corner tl" aria-hidden="true"></span>
+            <span class="corner tr" aria-hidden="true"></span>
+            <span class="corner bl" aria-hidden="true"></span>
+            <span class="corner br" aria-hidden="true"></span>
+
+            <span class="qr-badge">31 January 2027</span>
+            <h3>Boubhat Reception</h3>
+            <p class="qr-events-list">Bijjoypur Town Club</p>
+
+            <div class="qr-img-box">
+              <img src="assets/qr_reception.png" alt="Google Maps QR code for Club House, Bijjoypur Town Club, H.B Town, Sodepur, Kolkata" />
+            </div>
+
+            <p class="qr-address">“Club House”, Bijjoypur Town Club, H.B Town, Sodepur, Kolkata – 700110</p>
+
+            <div class="qr-actions">
+              <a class="btn btn-primary btn-sm" id="mapBtnReception" target="_blank" rel="noopener noreferrer">Open Google Maps</a>
+              <button type="button" class="btn btn-outline btn-sm copy-btn" data-address='"Club House", Bijjoypur Town Club, H.B Town, Sodepur, Kolkata - 700110'>Copy Address</button>
+              <a class="btn btn-ghost btn-sm" href="assets/qr_card_reception.png" download="QR_Reception_Sodepur.png">Download QR Card</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING PORTRAIT & BLESSINGS FOOTER -->
+    <section class="section closing-section">
+      <div class="container">
+        <div class="closing-card scroll-card">
+          <span class="corner tl" aria-hidden="true"></span>
+          <span class="corner tr" aria-hidden="true"></span>
+          <span class="corner bl" aria-hidden="true"></span>
+          <span class="corner br" aria-hidden="true"></span>
+
+          <div class="closing-artwork">
+            <img src="assets/couple_closing.jpg" alt="Illustrated portrait of newlywed couple Debarima and Indrashish under a lit mandap with sky lanterns" loading="lazy" />
+          </div>
+          <div class="closing-copy">
+            <p class="section-tag">With Warm Regards</p>
+            <h2>Your Presence &amp; Blessings</h2>
+            <p class="closing-message">
+              “Your presence and blessings will make our celebration complete.”
+            </p>
+            <p class="closing-signoff">— Paul Family</p>
+            <div class="gold-divider left-aligned" aria-hidden="true">
+              <span class="line"></span>
+              <span class="diamond">❖</span>
+              <span class="line"></span>
+            </div>
+            <p class="closing-sub">We look forward to celebrating together in Barrackpore &amp; Sodepur, January 2027.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Debarima &amp; Indrashish · 28–31 January 2027 · Crafted with love by the Paul Family</p>
+  </footer>
+
+  <!-- Toast feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
